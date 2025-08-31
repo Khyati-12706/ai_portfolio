@@ -1,0 +1,44 @@
+**Summary**
+
+Highly motivated and results-oriented recent graduate with a Bachelor of Science in Computer Science from the University of California, Berkeley, seeking an entry-level software engineering position.  Proven ability to collaborate effectively in team environments and deliver high-quality software solutions.  Eager to leverage strong programming skills and academic knowledge to contribute to a dynamic and innovative organization.
+
+
+**Experience**
+
+**Software Engineering Intern, Acme Corporation, Summer 2022**
+
+* Developed and implemented a new feature for the company's flagship product, resulting in a 10% increase in user engagement.
+* Collaborated with a team of five engineers to design and develop a new mobile application using Java and Android Studio.
+* Successfully debugged and resolved critical software issues, improving overall system stability.
+* Contributed to the improvement of existing software by identifying and fixing bugs.
+
+
+**Education**
+
+**University of California, Berkeley, Berkeley, CA**
+Bachelor of Science in Computer Science, May 2023
+GPA: 3.8
+
+
+**Skills**
+
+Programming Languages: Java, Python, C++, JavaScript
+Databases: SQL, MySQL
+Tools: Git, Android Studio, IntelliJ IDEA
+Operating Systems: Windows, macOS, Linux
+Other: Agile methodologies, problem-solving, teamwork, communication
+
+
+**Projects**
+
+**E-commerce Website (Personal Project)**
+
+* Developed a fully functional e-commerce website using Java, Spring Boot, and MySQL.
+* Implemented features such as user authentication, product catalog, shopping cart, and order processing.
+* Deployed the website to a cloud server using AWS.
+
+**Mobile Application for Task Management (Team Project)**
+
+* Collaborated with a team of three students to design and develop a mobile application for task management using Java and Android Studio.
+* Implemented features such as task creation, editing, and deletion, as well as user authentication and synchronization across multiple devices.
+* Successfully tested and deployed the application to Google Play Store.

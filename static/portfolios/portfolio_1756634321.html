@@ -1,0 +1,177 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pubali - Software Engineer Portfolio</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif; /* Professional font */
+            margin: 2em;
+            line-height: 1.6;
+            color: #333; /* Dark gray text */
+            background-color: #fff;
+        }
+
+        .section {
+            background-color: #f4f4f4; /* Light gray background for sections */
+            padding: 2em;
+            margin-bottom: 2em;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+
+        h1, h2, h3 {
+            font-weight: bold;
+            color: #222; /* Darker gray for headings */
+        }
+
+        h1 {
+            font-size: 48px;
+            margin-bottom: 1em;
+        }
+
+        h2 {
+            font-size: 36px;
+            margin-bottom: 0.8em;
+        }
+
+        h3 {
+            font-size: 32px;
+            margin-bottom: 0.6em;
+        }
+
+        p {
+            font-size: 24px;
+            margin-bottom: 1em;
+        }
+
+        ul {
+            font-size: 24px;
+            list-style-type: disc;
+            padding-left: 2em;
+            margin-bottom: 1em;
+
+        }
+
+        .portfolio-actions-fixed {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 1000;
+        }
+
+        .print-btn, .download-btn {
+            background-color: #333;
+            color: white;
+            padding: 1em 2em;
+            font-size: 18px;
+            margin-bottom: 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-left: 10px;
+        }
+
+
+        @media print {
+            .portfolio-actions-fixed {
+                display: none;
+            }
+            body {
+                font-size: 16px; /* Reduce font size for print */
+            }
+            .section {
+                page-break-inside: avoid; /* Prevents sections from breaking across pages */
+            }
+        }
+
+        @media (max-width: 768px) {
+            body {
+                margin: 1em;
+            }
+            h1 {
+                font-size: 36px;
+            }
+            h2 {
+                font-size: 28px;
+            }
+            h3 {
+                font-size: 24px;
+            }
+            p {
+                font-size: 18px;
+            }
+            ul {
+                font-size: 18px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <div class="portfolio-actions-fixed">
+        <button onclick="window.print()" class="print-btn">🖨️ Print Portfolio</button>
+        <button onclick="downloadPDF()" class="download-btn">📄 Download PDF</button>
+    </div>
+
+
+    <div class="section">
+        <h2><strong>Pubali</strong></h2>
+        <h1>Software Engineer</h1>
+    </div>
+
+    <div class="section">
+        <h2>Personal Information</h2>
+        <p><strong>Date of Birth:</strong> 2025-08-07</p>
+        <p><strong>Gender:</strong> Female</p>
+        <p><strong>Nationality:</strong> Indian</p>
+    </div>
+
+    <div class="section">
+        <h2>Contact Information</h2>
+        <p><strong>Address:</strong> kfa</p>
+        <p><strong>Email:</strong> khyatibajaj0@gmail.com</p>
+        <p><strong>Phone:</strong> 9646800136</p>
+    </div>
+
+    <div class="section">
+        <h2>Education</h2>
+        <p><strong>B.Tech</strong></p>
+    </div>
+
+    <div class="section">
+        <h2>Skills</h2>
+        <ul>
+            <li>JavaScript (js)</li>
+            <li>CSS (css)</li>
+            <li>HTML (html)</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Projects</h2>
+        <p><strong>AI Portfolio:</strong>  [Detailed description of the AI portfolio project goes here.  Explain the technologies used, the problem it solves, and the results achieved.  Be specific and quantify your accomplishments whenever possible.  For example: "Developed a machine learning model using Python and TensorFlow to predict customer churn, resulting in a 15% improvement in retention rates."] </p>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script>
+        async function downloadPDF() {
+            const { jsPDF } = window.jspdf;
+            const doc = new jsPDF("p", "pt", "a4");
+
+            const portfolioElement = document.body;
+
+            await doc.html(portfolioElement, {
+                callback: function (doc) {
+                    doc.save("portfolio.pdf");
+                },
+                x: 20,
+                y: 20
+            });
+        }
+    </script>
+</body>
+</html>
+```

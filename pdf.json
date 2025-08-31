@@ -1,0 +1,58 @@
+{
+  "pages": {
+    "1": {
+      "size": "A4",
+      "rotation": 0,
+      "content": {
+        "text": [
+          {
+            "text": "Page 1: Hello from pdfcpu!",
+            "x": 50,
+            "y": 750,
+            "width": 500,
+            "font": {
+              "name": "Helvetica",
+              "size": 18
+            }
+          }
+        ]
+      }
+    },
+    "2": {
+      "size": "A4",
+      "rotation": 0,
+      "content": {
+        "text": [
+          {
+            "text": "Page 2: Second page content",
+            "x": 50,
+            "y": 750,
+            "width": 500,
+            "font": {
+              "name": "Helvetica",
+              "size": 18
+            }
+          }
+        ]
+      }
+    },
+    "3": {
+      "size": "Letter",
+      "rotation": 0,
+      "content": {
+        "text": [
+          {
+            "text": "Page 3: Third page here",
+            "x": 50,
+            "y": 750,
+            "width": 500,
+            "font": {
+              "name": "Helvetica",
+              "size": 18
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,148 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pubali - Software Engineer</title>
+<style>
+body {
+  font-family: sans-serif;
+  font-size: 18px;
+  color: #fff;
+  background-color: #222;
+  margin: 0;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+h1, h2 {
+  font-weight: bold;
+  color: #eee; /*Slightly lighter white for better contrast*/
+}
+
+h1 {
+  font-size: 3em;
+  margin-bottom: 1em;
+}
+
+h2 {
+  font-size: 1.5em;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+
+section {
+  margin-bottom: 2em;
+}
+
+.details-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.details-table th, .details-table td {
+  padding: 0.5em 1em;
+  border: 1px solid #555; /*Darker gray border*/
+  text-align: left;
+}
+
+.details-table th {
+  background-color: #333; /*Darker gray background for header*/
+}
+
+@media print {
+  body {
+    background-color: white;
+    color: black;
+  }
+  .details-table th, .details-table td {
+    border: 1px solid black;
+    color: black;
+  }
+  .details-table th {
+    background-color: #f0f0f0; /*Light gray background for header in print*/
+  }
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 2em;
+    }
+    h2 {
+        font-size: 1.2em;
+    }
+    .details-table {
+        display: block; /* Stack table rows vertically */
+        overflow-x: auto; /* Add horizontal scroll if needed */
+    }
+    .details-table th, .details-table td {
+        display: block; /* Stack table cells vertically */
+        width: 100%; /* Make cells occupy full width */
+    }
+}
+
+</style>
+</head>
+<body>
+
+<h1>Pubali <span style="font-size: 0.8em;">Software Engineer</span></h1>
+
+<section>
+  <h2>Contact Details</h2>
+  <table class="details-table">
+    <tr><th>Email:</th><td>khyatibajaj0@gmail.com</td></tr>
+    <tr><th>Phone:</th><td>9646800136</td></tr>
+    <tr><th>Address:</th><td>hfvv</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2>Personal Information</h2>
+  <table class="details-table">
+    <tr><th>Date of Birth:</th><td>2025-08-21</td></tr>
+    <tr><th>Gender:</th><td>Female</td></tr>
+    <tr><th>Nationality:</th><td>Indian</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <p>joo<br>jiwid<br>wfw</p> </section>
+
+<section>
+  <h2>Skills</h2>
+  <p>fkwenw<br>fwjf<br>bfbs</p>
+</section>
+
+<section>
+  <h2>Projects</h2>
+  <p>fjf<br>wsbfjf</p>
+</section>
+
+</body>
+</html>
+```
+
+	<script>
+	function downloadPortfolio() {
+		const blob = new Blob([document.documentElement.outerHTML], {type: "text/html"});
+		const link = document.createElement("a");
+		link.href = URL.createObjectURL(blob);
+		link.download = "portfolio.html";
+		link.click();
+	}
+	</script>
+	
+	<div class="portfolio-actions" style="position: fixed; top: 20px; right: 20px;">
+		<button onclick="window.print()" 
+			style="padding:10px 16px; margin-right:8px; background:#000; color:#fff; border:none; border-radius:6px; cursor:pointer;">
+			🖨️ Print
+		</button>
+		<button onclick="downloadPortfolio()" 
+			style="padding:10px 16px; background:#000; color:#fff; border:none; border-radius:6px; cursor:pointer;">
+			⬇️ Download
+		</button>
+	</div>
+	

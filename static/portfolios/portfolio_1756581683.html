@@ -1,0 +1,227 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+<style>
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+/* Navigation */
+nav {
+  background: linear-gradient(to right, #ff6b6b, #feca57);
+  padding: 1rem 0;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+}
+
+nav li {
+  margin: 0 1rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #fff;
+  text-shadow: 0 0 10px rgba(255,255,255,0.5);
+}
+
+/*Hero Section*/
+.hero {
+  background: linear-gradient(to bottom, #48dbfb, #ff9ff3);
+  color: white;
+  text-align: center;
+  padding: 4rem 0;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+/*Section Style*/
+section {
+  padding: 4rem 0;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+/*About Section*/
+.about {
+  background: linear-gradient(to bottom, #54a0ff, #ff6b6b);
+  color: white;
+}
+
+/*Experience Section*/
+.experience {
+  background: linear-gradient(to bottom, #feca57, #48dbfb);
+  color: white;
+}
+
+.experience-item {
+  margin-bottom: 2rem;
+}
+
+/*Education Section*/
+.education {
+  background: linear-gradient(to bottom, #ff9ff3, #54a0ff);
+  color: white;
+}
+
+/*Skills Section*/
+.skills {
+  background: linear-gradient(to bottom, #ff6b6b, #feca57);
+  color: white;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.skill {
+  margin: 1rem;
+  padding: 1rem;
+  background-color: rgba(255,255,255,0.2);
+  border-radius: 5px;
+  text-align: center;
+}
+
+
+/*Projects Section*/
+.projects {
+  background: linear-gradient(to bottom, #48dbfb, #ff9ff3);
+  color: white;
+}
+
+.project {
+  margin-bottom: 2rem;
+}
+
+/*Contact Section*/
+.contact {
+  background: linear-gradient(to bottom, #54a0ff, #ff6b6b);
+  color: white;
+  padding: 2rem;
+}
+
+/*Responsive*/
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+  }
+  nav li {
+    margin: 0.5rem 0;
+  }
+  .hero h1 {
+    font-size: 2rem;
+  }
+  .hero p {
+    font-size: 1rem;
+  }
+}
+
+/*Buttons*/
+.btn {
+  background: linear-gradient(to right, #ff6b6b, #feca57);
+  color: white;
+  padding: 1rem 2rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background: linear-gradient(to right, #feca57, #ff6b6b);
+}
+</style>
+</head>
+<body>
+<nav>
+  <ul>
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section id="hero" class="hero">
+  <h1>Jane Doe</h1>
+  <p>Web Developer & Designer</p>
+</section>
+
+<section id="about" class="about">
+  <h2 class="section-title">About Me</h2>
+  <p>Experienced web developer with a passion for creating beautiful and functional websites.  Proficient in HTML, CSS, JavaScript, and various frameworks.</p>
+</section>
+
+<section id="experience" class="experience">
+  <h2 class="section-title">Experience</h2>
+  <div class="experience-item">
+    <h3>Web Developer</h3>
+    <p>Acme Corp - 2020-Present</p>
+    <p>Developed and maintained company website.</p>
+  </div>
+</section>
+
+<section id="education" class="education">
+  <h2 class="section-title">Education</h2>
+  <p>Bachelor of Science in Computer Science - University of Example - 2016-2020</p>
+</section>
+
+<section id="skills" class="skills">
+  <h2 class="section-title">Skills</h2>
+  <div class="skill">HTML</div>
+  <div class="skill">CSS</div>
+  <div class="skill">JavaScript</div>
+  <div class="skill">React</div>
+  <div class="skill">Node.js</div>
+</section>
+
+<section id="projects" class="projects">
+  <h2 class="section-title">Projects</h2>
+  <div class="project">
+    <h3>Project 1</h3>
+    <p>Description of Project 1</p>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2 class="section-title">Contact</h2>
+  <p>jane.doe@email.com</p>
+  <button class="btn">Get in Touch</button>
+</section>
+
+</body>
+</html>
+```

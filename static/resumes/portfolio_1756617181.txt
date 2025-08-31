@@ -1,0 +1,38 @@
+**Summary**
+
+Highly motivated and results-oriented recent graduate with a Bachelor of Science in Computer Science and a proven ability to design, develop, and implement software solutions.  Seeking an entry-level software engineering position where I can leverage my technical skills and contribute to a dynamic team.
+
+**Experience**
+
+**Software Engineering Intern | Acme Corporation | June 2022 – August 2022**
+
+* Assisted senior engineers in the development and testing of a new mobile application feature.
+* Contributed to the improvement of the company's internal documentation.
+* Gained practical experience in Agile software development methodologies.
+
+
+**Education**
+
+**Bachelor of Science in Computer Science | University of California, Berkeley | May 2023**
+
+* GPA: 3.7
+* Relevant Coursework: Data Structures and Algorithms, Object-Oriented Programming, Database Management, Software Engineering
+
+
+**Skills**
+
+* Programming Languages: Java, Python, C++, JavaScript
+* Databases: SQL, MySQL
+* Tools: Git, Docker, AWS
+* Methodologies: Agile
+
+
+**Projects**
+
+**Personal Portfolio Website | January 2023 – Present**
+
+* Developed a responsive website showcasing personal projects and skills using HTML, CSS, and JavaScript.
+
+**E-commerce Web Application | September 2021 – December 2021**
+
+* Designed and implemented a functional e-commerce web application using Java, Spring Boot, and MySQL.  The application included user authentication, product catalog, and shopping cart functionalities.

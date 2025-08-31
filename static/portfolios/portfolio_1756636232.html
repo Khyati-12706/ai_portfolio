@@ -1,0 +1,114 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pubali - Software Engineer Resume</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+.container {
+  display: flex;
+  width: 100%;
+}
+
+.column-left {
+  width: 20%;
+  background-color: #f2f2f2;
+  padding: 20px;
+  border-right: 1px solid black;
+}
+
+.column-right {
+  width: 80%;
+  padding: 20px;
+}
+
+.section-header {
+  background-color: #ddd;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.contact-info {
+  margin-bottom: 15px;
+}
+
+.contact-info i {
+  margin-right: 5px;
+}
+
+.portfolio-actions-fixed {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+}
+
+.print-btn, .download-btn {
+    padding: 10px 20px;
+    margin-left: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+</style>
+</head>
+<body>
+
+<div class="portfolio-actions-fixed">
+    <button onclick="window.print()" class="print-btn">🖨️ Print Portfolio</button>
+    <button onclick="downloadPDF()" class="download-btn">📄 Download PDF</button>
+</div>
+
+<div class="container">
+  <div class="column-left">
+    <div class="section-header">Contact Information</div>
+    <div class="contact-info"><i class="fas fa-phone"></i> 9646800136</div>
+    <div class="contact-info"><i class="fas fa-envelope"></i> khyatibajaj0@gmail.com</div>
+    <div class="contact-info"><i class="fas fa-map-marker-alt"></i> n</div>
+
+    <div class="section-header">Education</div>
+    <p>jhi</p>
+
+    <div class="section-header">Skills</div>
+    <p>js, css</p>
+
+    <div class="section-header">Languages</div>
+    <p></p> 
+  </div>
+  <div class="column-right">
+    <h1 style="text-align: center;">Pubali</h1>
+    <h2 style="text-align: center;">Software Engineer</h2>
+    <p> </p>
+
+    <div class="section-header">Projects</div>
+    <p>ai portfolio</p>
+
+  </div>
+</div>
+
+<script>
+async function downloadPDF() {
+    const { jsPDF } = window.jspdf;
+    const doc = new jsPDF("p", "pt", "a4");
+    
+    const portfolioElement = document.body;
+    
+    await doc.html(portfolioElement, {
+        callback: function (doc) {
+            doc.save("portfolio.pdf");
+        },
+        x: 20,
+        y: 20
+    });
+}
+</script>
+
+</body>
+</html>
+```
+
+Remember to include the jsPDF library in your HTML file for the download functionality to work.  You can include it via a `<script>` tag linking to a CDN or by downloading the library and including it locally.  This example omits the library inclusion for brevity, as it's a large file.  Also note that Font Awesome icons are referenced but not actually included; you'll need to add a Font Awesome link in the `<head>` to use them.

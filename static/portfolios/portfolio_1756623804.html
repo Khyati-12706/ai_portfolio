@@ -1,0 +1,125 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pubali - Software Engineer</title>
+<style>
+body {
+  font-family: sans-serif;
+  font-size: 18px;
+  color: #fff;
+  background-color: #222;
+  margin: 0;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+h1, h2 {
+  font-weight: bold;
+  color: #eee;
+}
+
+h1 {
+  font-size: 3em;
+  margin-bottom: 1em;
+}
+
+h2 {
+  font-size: 1.5em;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+
+section {
+  margin-bottom: 2em;
+}
+
+.detail {
+    display: flex;
+    flex-direction: column; /* Stack vertically on smaller screens */
+    gap: 0.5em; /* Add some space between items */
+}
+
+.detail > div {
+    display: flex;
+    align-items: center;
+    gap: 1em; /* Add space between label and value */
+}
+
+.detail label{
+    font-weight: bold;
+    color: #ccc;
+}
+
+
+.detail .value{
+    color: #eee;
+}
+
+@media print {
+  body {
+    background-color: white;
+    color: black;
+  }
+  h1, h2 {
+    color: black;
+  }
+    .detail label{
+        color: black;
+    }
+    .detail .value{
+        color: black;
+    }
+}
+
+@media (min-width: 768px) {
+  .detail {
+    flex-direction: row; /* Arrange horizontally on larger screens */
+    justify-content: space-between; /* Distribute space evenly */
+  }
+}
+
+</style>
+</head>
+<body>
+
+<h1>Pubali <span style="font-size: 0.7em; font-weight: normal;">Software Engineer</span></h1>
+
+<section>
+  <h2>Contact Information</h2>
+  <div class="detail">
+    <div><label>Email:</label> <span class="value">khyatibajaj0@gmail.com</span></div>
+    <div><label>Phone:</label> <span class="value">+91 9646800136</span></div> 
+    <!--Added +91 for better readability of the phone number-->
+    </div>
+</section>
+
+<section>
+  <h2>Personal Details</h2>
+  <div class="detail">
+    <div><label>Date of Birth:</label> <span class="value">August 12, 2025</span></div>
+    <div><label>Gender:</label> <span class="value">Female</span></div>
+    <div><label>Nationality:</label> <span class="value">Indian</span></div>
+    <div><label>Address:</label> <span class="value">hfvv</span></div> </div>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <p>kdhdid<br>jqu<br>qje</p>  <!-- Placeholder data, needs improvement -->
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <p>dhd</p> <!-- Placeholder data, needs improvement -->
+</section>
+
+<section>
+  <h2>Projects</h2>
+  <p>qjq</p> <!-- Placeholder data, needs improvement -->
+</section>
+
+</body>
+</html>
+```

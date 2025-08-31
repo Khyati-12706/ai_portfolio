@@ -1,0 +1,111 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio - [Resume Name]</title>
+<style>
+body { font-family: 'Open Sans', sans-serif; margin: 0; background-color: #f4f4f4; color: #333; }
+.container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+header { background-color: #333; color: white; padding: 50px 0; text-align: center; }
+h1 { font-size: 3em; margin-bottom: 10px; }
+h2 { font-size: 2em; margin-bottom: 20px; }
+section { padding: 40px 0; }
+.about, .experience, .education, .skills, .projects, .contact { display: flex; flex-wrap: wrap; justify-content: space-between; }
+.about-item, .experience-item, .education-item, .skill-item, .project-item { width: 48%; padding: 10px; box-shadow: 2px 2px 5px rgba(0,0,0,0.1); margin-bottom: 20px; }
+.skill-item { display: flex; align-items: center; }
+.skill-bar { height: 20px; background-color: #eee; border-radius: 5px; overflow: hidden; }
+.skill-bar-fill { height: 100%; background-color: #333; transition: width 0.5s ease; }
+.project-item img { max-width: 100%; height: auto; }
+.contact-form { display: flex; flex-direction: column; }
+.contact-form input, .contact-form textarea { padding: 10px; margin-bottom: 10px; border: 1px solid #ccc; }
+button { background-color: #333; color: white; padding: 10px 20px; border: none; cursor: pointer; transition: background-color 0.3s ease; }
+button:hover { background-color: #555; }
+@media (max-width: 768px) {
+  .about-item, .experience-item, .education-item, .skill-item, .project-item { width: 100%; }
+}
+/* Add more media queries for responsiveness */
+
+@font-face {
+  font-family: 'MyCustomFont';
+  src: url('path/to/your/font.woff2') format('woff2'),
+       url('path/to/your/font.woff') format('woff');
+}
+
+
+</style>
+</head>
+<body>
+<header>
+  <h1>[Resume Name]</h1>
+  <p>[Short tagline]</p>
+</header>
+
+<section class="about container">
+  <h2>About Me</h2>
+  <div class="about-item">
+    <p>[About me text extracted from resume]</p>
+  </div>
+</section>
+
+<section class="experience container">
+  <h2>Experience</h2>
+  <div class="experience-item">
+    <h3>[Job Title]</h3>
+    <p>[Company Name] - [Dates]</p>
+    <p>[Description]</p>
+  </div>
+    </section>
+
+<section class="education container">
+  <h2>Education</h2>
+  <div class="education-item">
+    <h3>[Degree]</h3>
+    <p>[University Name] - [Dates]</p>
+  </div>
+</section>
+
+<section class="skills container">
+  <h2>Skills</h2>
+  <div class="skill-item">
+    <p>HTML</p>
+    <div class="skill-bar"><div class="skill-bar-fill" style="width: 90%;"></div></div>
+  </div>
+    <div class="skill-item">
+    <p>CSS</p>
+    <div class="skill-bar"><div class="skill-bar-fill" style="width: 85%;"></div></div>
+  </div>
+</section>
+
+<section class="projects container">
+  <h2>Projects</h2>
+  <div class="project-item">
+    <h3>[Project Name]</h3>
+    <img src="placeholder.jpg" alt="[Project Image]">
+    <p>[Project Description]</p>
+  </div>
+</section>
+
+<section class="contact container">
+  <h2>Contact</h2>
+  <form class="contact-form">
+    <input type="text" placeholder="Name">
+    <input type="email" placeholder="Email">
+    <textarea placeholder="Message"></textarea>
+    <button type="submit">Send</button>
+  </form>
+</section>
+
+<script>
+// Add any JavaScript for animations and interactions here.  For example:
+const skillBars = document.querySelectorAll('.skill-bar-fill');
+skillBars.forEach(bar => {
+  bar.style.width = bar.parentNode.dataset.width + '%';
+});
+
+</script>
+
+</body>
+</html>
+```

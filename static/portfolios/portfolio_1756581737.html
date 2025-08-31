@@ -1,0 +1,209 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio - [Resume Name]</title>
+<style>
+  /*Import Google Font*/
+  @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+
+  body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    background-color: #f8fafc;
+    color: #334155;
+    line-height: 1.6;
+  }
+
+  /*Navigation*/
+  nav {
+    background-color: #ffffff;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+  }
+
+  nav li {
+    margin-left: 2rem;
+  }
+
+  nav a {
+    text-decoration: none;
+    color: #334155;
+    font-weight: 500;
+    transition: color 0.3s ease;
+  }
+
+  nav a:hover {
+    color: #3b82f6;
+  }
+
+  /*Hero Section*/
+  .hero {
+    background-color: #ffffff;
+    padding: 4rem 2rem;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+  }
+
+  .hero p {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+  }
+
+  /*Sections*/
+  section {
+    padding: 4rem 2rem;
+    background-color: #ffffff;
+    margin-bottom: 2rem;
+  }
+
+  section h2 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+  }
+
+  /*Experience, Education, Skills, Projects*/
+  .item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 2rem;
+  }
+  .item .icon{
+    margin-right: 1rem;
+    font-size: 1.5rem;
+    color: #3b82f6;
+  }
+  .item p{
+    margin: 0;
+  }
+
+  /*Responsive*/
+  @media (max-width: 768px) {
+    nav ul {
+      flex-direction: column;
+      align-items: center;
+    }
+    nav li {
+      margin-left: 0;
+      margin-bottom: 1rem;
+    }
+
+    .item {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    .item .icon{
+      margin-bottom: 0.5rem;
+    }
+  }
+
+  /*Contact*/
+  #contact form {
+    display: flex;
+    flex-direction: column;
+  }
+
+  #contact input, #contact textarea {
+    padding: 0.8rem;
+    margin-bottom: 1rem;
+    border: 1px solid #64748b;
+  }
+
+  #contact button {
+    padding: 0.8rem 1.5rem;
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    cursor: pointer;
+  }
+
+</style>
+</head>
+<body>
+<nav>
+  <a href="#">Portfolio</a>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section class="hero" id="hero">
+  <h1>[Resume Name]</h1>
+  <p>[Short professional summary]</p>
+</section>
+
+<section id="about">
+  <h2>About</h2>
+  <p>[About me content]</p>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="item"> <i class="icon">&#128204;</i> <p>[Job Title 1] at [Company 1] ([Dates])<br>[Brief description]</p></div>
+  <div class="item"> <i class="icon">&#128204;</i> <p>[Job Title 2] at [Company 2] ([Dates])<br>[Brief description]</p></div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="item"> <i class="icon">&#127891;</i> <p>[Degree] at [University] ([Dates])</p></div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="item"> <i class="icon">&#128187;</i> <p>HTML, CSS, JavaScript, React, Node.js, Python, SQL</p></div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="item"> <i class="icon">&#127912;</i> <p>[Project Title 1]: [Brief description and link if available]</p></div>
+  <div class="item"> <i class="icon">&#127912;</i> <p>[Project Title 2]: [Brief description and link if available]</p></div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <form>
+    <input type="text" placeholder="Name" required>
+    <input type="email" placeholder="Email" required>
+    <textarea placeholder="Message" required></textarea>
+    <button type="submit">Send</button>
+  </form>
+</section>
+
+<script>
+// Add any JavaScript for animations here.  For example, simple fade-in:
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('show');
+    }
+  });
+});
+const hiddenElements = document.querySelectorAll('section');
+hiddenElements.forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
+```
